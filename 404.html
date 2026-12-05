@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matyáš Strnad - 404</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#000000">
+<link rel="preload" href="/assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+(function () {
+  try {
+    var d = document.documentElement, k = 'swarm-build';
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    if (navigator.connection && navigator.connection.saveData) return;
+    if (localStorage.getItem(k + '-off') === '1') return;
+    d.classList.add('swarm-js', 'hero-building');   // hero-building locks scrolling until the build ends
+    setTimeout(function () { if (!window.__swarmBuild) d.classList.remove('swarm-js', 'hero-building'); }, 6000);
+  } catch (e) {}
+})();
+</script>
+<script>if (location.pathname !== '/404') history.replaceState(null, '', '/404');</script>
+<link rel="stylesheet" href="/swarm-build.css">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<a class="skip" href="#contact">Skip to main content</a>
+<div class="slider">
+<div class="page" data-swarm>
+  <header class="bar">
+    <a href="/" class="mark" data-swarm-step="fetch" data-swarm-origin data-swarm-label="logo">Matyáš Strnad</a>
+    <a class="cta" aria-label="Contact by email" data-swarm-step="frame" data-swarm-label="contact button" href="mailto:hello@matyas-strnad.cz">Contact</a>
+  </header>
+
+  <main id="contact" class="contact">
+    <div class="wrap">
+      <h2 data-swarm-step="type" data-swarm-cps="22" data-swarm-label="h2">Page not found</h2>
+      <p class="mail static" data-swarm-step="frame" data-swarm-label="error code">404</p>
+    </div>
+  </main>
+</div>
+
+<footer>
+  <svg class="wordmark" viewBox="0 0 1000 120" aria-hidden="true" focusable="false">
+    <defs>
+      <text id="nm" x="0" y="100" font-size="100">MATYÁŠ STRNAD</text>
+      <clipPath id="letters"><use href="#nm"/></clipPath>
+      <filter id="goo" filterUnits="userSpaceOnUse" x="-50" y="-60" width="1100" height="300" color-interpolation-filters="sRGB">
+        <feGaussianBlur in="SourceGraphic" stdDeviation="3.5" result="b"/>
+        <feColorMatrix in="b" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 24 -10"/>
+      </filter>
+      <mask id="outside" maskUnits="userSpaceOnUse" x="-20" y="-40" width="1040" height="200">
+        <rect x="-20" y="-40" width="1040" height="200" fill="#fff"/>
+        <use href="#nm" fill="#000"/>
+      </mask>
+    </defs>
+    <use href="#nm" fill="none" stroke="#050505" stroke-width="8" stroke-linejoin="round" mask="url(#outside)"/>
+    <g clip-path="url(#letters)"><g id="liquid" filter="url(#goo)" stroke="#fff" stroke-linecap="round" fill="none"></g></g>
+  </svg>
+  <p class="copy">© <span id="year"></span> Matyáš Strnad. All rights reserved.</p>
+</footer>
+</div>
+
+<script src="/script.js"></script>
+<script type="module">
+  import { swarmBuild } from '/swarm-build.js';
+  const unlock = () => document.documentElement.classList.remove('hero-building');
+  swarmBuild({
+    once: 'always',
+    trace: false,
+    you: false,
+    crew: { planner: '#8FA2FF', retriever: '#7BE0C3', writer: '#CFCBFF', stylist: '#FF9F7A', eval: '#9BE08A', guardrail: '#FFD166' },
+    onRegionEnd: unlock
+  }).start();
+  // if the build never starts (no .swarm-js), nothing is locked
+  if (!document.documentElement.classList.contains('swarm-js')) unlock();
+</script>
+</body>
+</html>
