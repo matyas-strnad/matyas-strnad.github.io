@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://matyas-strnad.cz
+Sitemap: https://matyas-strnad.cz/sitemap.xml
