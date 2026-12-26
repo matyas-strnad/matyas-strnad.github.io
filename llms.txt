@@ -1,0 +1,13 @@
+# Matyáš Strnad
+
+> Portfolio of Matyáš Strnad, a developer and designer who builds websites and apps.
+
+The site is a single page with contact details. To ask about working together, email hello@matyas-strnad.cz.
+
+## Pages
+
+- [Home](https://matyas-strnad.cz/): Name and contact email
+
+## Contact
+
+- [hello@matyas-strnad.cz](mailto:hello@matyas-strnad.cz): Email for work and project enquiries

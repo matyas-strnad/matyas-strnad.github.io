@@ -1,4 +1,5 @@
-document.getElementById('year').textContent = new Date().getFullYear();
+const year = new Date().getFullYear();
+if (year > 2026) document.getElementById('year').textContent = `2026 - ${year}`;
 
 // Accessibility: keep the page inert while the intro build plays, and fall back to normal
 // scrolling when the content is taller than the screen (zoomed in, or a very short window).
